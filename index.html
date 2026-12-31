@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Francisco Jolomba — Economist, Accountant, Financial Analyst & Business Consultant. Portfólio profissional freelancer internacional. Lobito, Angola." />
+<meta name="author" content="Francisco Jolomba" />
+<meta name="keywords" content="Francisco Jolomba, Economist, Accountant, Financial Analyst, Business Consultant, Angola, Freelance, Import, International Trade" />
+<meta property="og:title" content="Francisco Jolomba — Professional Freelance Portfolio" />
+<meta property="og:description" content="Transforming Financial Data into Strategic Business Decisions." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="staid.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Francisco Jolomba — Professional Freelance Portfolio" />
+<meta name="twitter:description" content="Transforming Financial Data into Strategic Business Decisions." />
+<title>Francisco Jolomba — Economist | Accountant | Business Consultant</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230B1F3A'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23D6AE63' font-family='Georgia,serif' font-weight='bold'%3EFJ%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* =========================================================
+   FRANCISCO JOLOMBA — PROFESSIONAL FREELANCE PORTFOLIO
+   ========================================================= */
+
+*,*::before,*::after{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+img{max-width:100%;display:block;}
+ul,ol{padding-left:1.2rem;margin:0;}
+button{font:inherit;cursor:pointer;}
+a{color:inherit;text-decoration:none;}
+
+:root{
+  --navy:#0B1F3A;
+  --navy-2:#163B63;
+  --gold:#D6AE63;
+  --white:#FFFFFF;
+  --light:#F4F6F9;
+  --muted:#6b7480;
+  --border:rgba(11,31,58,.12);
+  --shadow:0 10px 30px rgba(11,31,58,.08);
+  --shadow-strong:0 20px 50px rgba(11,31,58,.18);
+  --bg:var(--white);
+  --bg-alt:var(--light);
+  --text:var(--navy);
+  --text-soft:#384358;
+  --card:var(--white);
+  --card-border:var(--border);
+  --radius:14px;
+  --container:1180px;
+  --font-heading:'Playfair Display',Georgia,serif;
+  --font-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#07142a;
+  --bg-alt:#0B1F3A;
+  --text:#eef2f7;
+  --text-soft:#c2ccda;
+  --card:#0f2544;
+  --card-border:rgba(214,174,99,.18);
+  --muted:#9fb0c4;
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+  --shadow-strong:0 20px 50px rgba(0,0,0,.55);
+}
+
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .35s ease,color .35s ease;}
+h1,h2,h3,h4{font-family:var(--font-heading);color:var(--text);letter-spacing:.2px;margin:0 0 .5rem;}
+p{margin:0 0 1rem;color:var(--text-soft);}
+.container{width:100%;max-width:var(--container);margin:0 auto;padding:0 1.25rem;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--navy);padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:999;}
+.skip-link:focus{left:0;}
+
+/* ---------- BUTTONS ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;letter-spacing:.3px;border:1.5px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s,border-color .2s;}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--gold);color:var(--navy);box-shadow:0 8px 22px rgba(214,174,99,.35);}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(214,174,99,.5);}
+.btn-outline{background:transparent;color:var(--text);border-color:var(--gold);}
+.btn-outline:hover{background:var(--gold);color:var(--navy);}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--card-border);}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);}
+.btn-whatsapp{background:#25D366;color:#083a1d;}
+.btn-whatsapp:hover{background:#1ebe5a;}
+.btn-block{width:100%;}
+.icon-btn{background:transparent;border:1.5px solid var(--card-border);color:var(--text);width:42px;height:42px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;transition:border-color .2s,color .2s,background .2s;}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold);}
+
+/* ---------- HEADER ---------- */
+.site-header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--card-border);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem;}
+.brand{display:flex;align-items:center;gap:.7rem;}
+.brand-mark{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;background:var(--navy);color:var(--gold);font-family:var(--font-heading);font-weight:700;border-radius:12px;letter-spacing:1px;}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;}
+.brand-text strong{font-size:.9rem;letter-spacing:1.5px;color:var(--text);}
+.brand-text small{color:var(--muted);font-size:.7rem;letter-spacing:.5px;}
+.nav-list{display:flex;gap:1.25rem;list-style:none;padding:0;margin:0;}
+.nav-list a{font-size:.85rem;font-weight:500;color:var(--text-soft);letter-spacing:.3px;position:relative;padding:.3rem 0;transition:color .2s;}
+.nav-list a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:width .25s ease;}
+.nav-list a:hover{color:var(--gold);}
+.nav-list a:hover::after{width:100%;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.menu-btn{display:none;width:42px;height:42px;background:transparent;border:1.5px solid var(--card-border);border-radius:12px;padding:0;flex-direction:column;align-items:center;justify-content:center;gap:5px;}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--text);transition:transform .25s,opacity .25s;}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ---------- SECTIONS ---------- */
+.section{padding:5rem 0;}
+.section-alt{background:var(--bg-alt);}
+.section-head{max-width:720px;margin:0 auto 2.5rem;text-align:center;}
+.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:600;margin-bottom:.5rem;}
+.section-title{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:.8rem;}
+.section-sub{color:var(--muted);font-size:1rem;}
+
+/* ---------- HERO ---------- */
+.hero{padding:5rem 0 4rem;background:radial-gradient(circle at 80% 20%,rgba(214,174,99,.12),transparent 45%),radial-gradient(circle at 10% 90%,rgba(22,59,99,.15),transparent 40%),var(--bg);}
+.hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center;}
+.hero-name{font-size:clamp(2rem,4.5vw,3.3rem);letter-spacing:2px;margin:.5rem 0;}
+.hero-title{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--gold);font-weight:600;letter-spacing:.3px;margin-bottom:1.2rem;}
+.hero-lead{font-size:1rem;color:var(--text-soft);max-width:560px;}
+.hero-quote{margin:1.5rem 0 1.8rem;padding:1rem 1.2rem;border-left:3px solid var(--gold);background:var(--card);color:var(--text);font-family:var(--font-heading);font-style:italic;font-size:1.05rem;border-radius:0 12px 12px 0;max-width:560px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem;}
+.hero-meta{list-style:none;padding:0;display:flex;flex-direction:column;gap:.4rem;font-size:.9rem;color:var(--text-soft);}
+.hero-meta li{display:flex;gap:.6rem;align-items:center;}
+.hero-meta span{color:var(--gold);font-weight:700;width:20px;text-align:center;}
+.hero-meta a:hover{color:var(--gold);}
+.hero-photo{margin:0;position:relative;}
+.hero-photo img,.hero-photo .avatar-fallback{width:100%;height:auto;border-radius:20px;box-shadow:var(--shadow-strong);border:4px solid var(--card);aspect-ratio:4/5;object-fit:cover;background:var(--bg-alt);}
+.hero-photo .avatar-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:5rem;font-weight:700;color:var(--gold);background:linear-gradient(135deg,var(--navy),var(--navy-2));}
+.hero-photo figcaption{text-align:center;font-size:.82rem;color:var(--muted);margin-top:.8rem;letter-spacing:.3px;}
+
+/* ---------- ABOUT ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+.about-col{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+.about-col h3{font-size:1.1rem;margin-bottom:.8rem;color:var(--gold);letter-spacing:.5px;}
+.about-col p{color:var(--text-soft);font-size:.95rem;}
+
+/* ---------- CARDS ---------- */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;}
+.cards-grid.two-col{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.service-card,.edu-card,.lang-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;gap:.6rem;}
+.service-card:hover,.edu-card:hover,.lang-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-strong);border-color:var(--gold);}
+.service-icon{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:var(--gold);display:inline-flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:700;margin-bottom:.4rem;}
+.service-card h3{font-size:1.05rem;margin:0;}
+.service-card p{color:var(--text-soft);font-size:.9rem;flex:1;}
+.service-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;}
+.service-actions .btn{padding:.55rem 1rem;font-size:.82rem;flex:1;min-width:130px;}
+.edu-card h3{font-size:1rem;letter-spacing:.4px;margin:0;}
+.edu-degree{color:var(--gold);font-weight:600;margin:0;font-size:.95rem;}
+.edu-card .period{color:var(--muted);font-size:.85rem;margin:0;}
+
+/* ---------- TIMELINE ---------- */
+.timeline{list-style:none;padding:0;margin:0 auto;max-width:900px;position:relative;}
+.timeline::before{content:"";position:absolute;left:15px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--card-border));}
+.timeline-item{position:relative;padding-left:48px;margin-bottom:1.6rem;}
+.timeline-dot{position:absolute;left:8px;top:22px;width:16px;height:16px;border-radius:50%;background:var(--gold);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--gold);}
+.timeline-card{background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:1.4rem 1.5rem;box-shadow:var(--shadow);transition:border-color .25s,transform .25s;}
+.timeline-card:hover{border-color:var(--gold);transform:translateX(4px);}
+.timeline-card h3{margin:0 0 .2rem;font-size:1.05rem;letter-spacing:.4px;}
+.timeline-card .role{color:var(--gold);font-weight:600;margin:0 0 .2rem;font-size:.95rem;}
+.timeline-card .period{color:var(--muted);font-size:.85rem;margin:0 0 .8rem;}
+.timeline-card ul{margin:0;padding-left:1.1rem;color:var(--text-soft);font-size:.9rem;}
+.timeline-card li{margin-bottom:.3rem;}
+
+/* ---------- SKILLS ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;}
+.skill-item{background:var(--card);border:1px solid var(--card-border);border-radius:12px;padding:1rem 1.1rem;display:flex;align-items:center;gap:.8rem;transition:border-color .25s,transform .25s;}
+.skill-item:hover{border-color:var(--gold);transform:translateY(-2px);}
+.skill-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);flex-shrink:0;box-shadow:0 0 0 4px rgba(214,174,99,.18);}
+.skill-name{font-weight:500;font-size:.92rem;color:var(--text);}
+
+/* ---------- LANGUAGES ---------- */
+.lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem;}
+.lang-card{align-items:center;text-align:center;}
+.lang-flag{font-size:2rem;line-height:1;}
+.lang-card h3{margin:.4rem 0 .2rem;font-size:1rem;}
+.lang-card p{color:var(--gold);font-weight:600;font-size:.9rem;margin:0;}
+
+/* ---------- PROJECTS (honest notice) ---------- */
+.projects-notice{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--card-border);border-left:4px solid var(--gold);border-radius:var(--radius);padding:1.8rem 2rem;box-shadow:var(--shadow);text-align:center;}
+.projects-notice h3{color:var(--gold);font-size:1.1rem;margin-bottom:.6rem;}
+.projects-notice p{color:var(--text-soft);font-size:.95rem;margin:0;}
+
+/* ---------- CONTACT ---------- */
+.contact-card{max-width:860px;margin:0 auto;background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);padding:2.2rem;box-shadow:var(--shadow);text-align:center;}
+.contact-card h3{font-size:1.15rem;color:var(--gold);letter-spacing:.5px;margin-bottom:1rem;}
+.contact-card p{color:var(--text-soft);font-size:.95rem;max-width:560px;margin:0 auto 1.5rem;}
+.contact-buttons{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-bottom:1.8rem;}
+.contact-buttons .btn{min-width:200px;}
+.contact-list{list-style:none;padding:0;display:flex;flex-direction:column;gap:.6rem;font-size:.92rem;color:var(--text-soft);max-width:400px;margin:0 auto;}
+.contact-list li{display:flex;gap:.6rem;align-items:center;justify-content:flex-start;text-align:left;}
+.contact-list span{color:var(--gold);font-weight:700;width:20px;text-align:center;flex-shrink:0;}
+.contact-list a:hover{color:var(--gold);}
+
+/* ---------- FOOTER ---------- */
+.site-footer{background:var(--navy);color:#dbe4ef;padding:2.5rem 0 1.5rem;}
+.footer-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem;align-items:start;}
+.footer-brand h3{color:var(--gold);font-size:1.05rem;letter-spacing:1.5px;margin-bottom:.3rem;}
+.footer-brand p{color:#b8c6d8;font-size:.85rem;margin:0 0 .2rem;}
+.footer-links{display:flex;gap:1rem;flex-wrap:wrap;justify-content:flex-end;}
+.footer-links a{color:#dbe4ef;font-size:.85rem;transition:color .2s;}
+.footer-links a:hover{color:var(--gold);}
+.footer-copy{grid-column:1/-1;text-align:center;font-size:.78rem;color:#8fa3bc;border-top:1px solid rgba(214,174,99,.2);padding-top:1rem;margin-top:1rem;}
+
+/* ---------- REVEAL ANIMATION ---------- */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-photo{max-width:340px;margin:0 auto;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;text-align:center;}
+  .footer-links{justify-content:center;}
+  .nav{position:fixed;top:70px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--card-border);padding:1.5rem 1.25rem;transform:translateY(-120%);transition:transform .3s ease;box-shadow:var(--shadow-strong);}
+  .nav.open{transform:translateY(0);}
+  .nav-list{flex-direction:column;gap:.8rem;align-items:flex-start;}
+  .menu-btn{display:flex;}
+}
+@media (max-width:640px){
+  .section{padding:3.5rem 0;}
+  .hero{padding:3rem 0 2.5rem;}
+  .brand-text small{display:none;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions .btn{width:100%;}
+  .cards-grid{grid-template-columns:1fr;}
+  .timeline::before{left:10px;}
+  .timeline-item{padding-left:34px;}
+  .timeline-dot{left:3px;width:14px;height:14px;}
+  .contact-buttons{flex-direction:column;}
+  .contact-buttons .btn{width:100%;}
+}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="brand" aria-label="Francisco Jolomba — Home">
+      <span class="brand-mark">FJ</span>
+      <span class="brand-text">
+        <strong>FRANCISCO JOLOMBA</strong>
+        <small data-i18n="brand.tagline">Economist · Accountant · Business Consultant</small>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button id="langToggle" class="icon-btn" aria-label="Toggle language" title="PT / EN"><span id="langLabel">PT</span></button>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Light / Dark"><span id="themeIcon">◐</span></button>
+      <button id="menuToggle" class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Lobito · Angola · Available for international projects</p>
+        <h1 class="hero-name">FRANCISCO JOLOMBA</h1>
+        <p class="hero-title" data-i18n="hero.title">Economist | Accountant | Financial Analyst | Business Consultant</p>
+        <p class="hero-lead" data-i18n="hero.lead">Economist and Accountant with academic training in Economics and Accounting & Management. I help companies make better decisions through financial analysis, cost control and international trade support.</p>
+        <blockquote class="hero-quote" data-i18n="hero.quote">“Transforming Financial Data into Strategic Business Decisions.”</blockquote>
+        <div class="hero-actions">
+          <a href="https://wa.me/244944269698?text=Hello%20Francisco%2C%20I%20would%20like%20to%20hire%20you." target="_blank" rel="noopener" class="btn btn-primary" data-i18n="hero.hire">Hire Me (WhatsApp)</a>
+          <a href="mailto:jolomba20@gmail.com?subject=Project%20Inquiry" class="btn btn-outline" data-i18n="hero.email">Email Me</a>
+          <a href="#services" class="btn btn-ghost" data-i18n="hero.services">View Services</a>
+        </div>
+        <ul class="hero-meta">
+          <li><span aria-hidden="true">✉</span><a href="mailto:jolomba20@gmail.com">jolomba20@gmail.com</a></li>
+          <li><span aria-hidden="true">☎</span><a href="tel:+244944269698">+244 944 269 698</a></li>
+          <li><span aria-hidden="true">in</span><a href="https://linkedin.com/in/staidjob" target="_blank" rel="noopener">linkedin.com/in/staidjob</a></li>
+        </ul>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/images/staid.png" alt="Portrait of Francisco Jolomba" id="profileImg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="avatar-fallback" style="display:none;">FJ</div>
+        <figcaption data-i18n="hero.photoCaption">Francisco Jolomba — Lobito, Angola</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+        <h2 class="section-title" data-i18n="about.title">About Me</h2>
+      </header>
+      <div class="about-grid">
+        <div class="about-col" lang="pt">
+          <h3>Português</h3>
+          <p>Sou <strong>Francisco Jolomba</strong>, Economista e Contabilista, com formação académica em Economia e Contabilidade e Gestão. Possuo experiência em análise económica, gestão financeira, contabilidade e operações de comércio internacional. Tenho competências na interpretação de dados financeiros, planeamento estratégico, controlo de custos, elaboração de relatórios e apoio à tomada de decisão empresarial.</p>
+        </div>
+        <div class="about-col" lang="en">
+          <h3>English</h3>
+          <p>I am <strong>Francisco Jolomba</strong>, an Economist and Accountant with academic training in Economics and Accounting & Management. I have experience in economic analysis, financial management, accounting, and international trade operations. My skills include interpreting financial data, strategic planning, cost control, reporting, and supporting business decision-making.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section id="services" class="section section-alt reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="services.eyebrow">Services</p>
+        <h2 class="section-title" data-i18n="services.title">What I Do</h2>
+        <p class="section-sub" data-i18n="services.sub">Professional services focused on analysis, accounting, consulting and international trade.</p>
+      </header>
+      <div class="cards-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="experience.eyebrow">Experience</p>
+        <h2 class="section-title" data-i18n="experience.title">Professional Experience</h2>
+      </header>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <h3>LOBINAVE, LDA.</h3>
+            <p class="role" data-i18n="exp.lobinave.role">Inspector — Commercial Department</p>
+            <p class="period">Agosto 2026 – Outubro 2026</p>
+            <ul data-i18n="exp.lobinave.duties">
+              <li>Conferência de facturas e notas de crédito.</li>
+              <li>Elaboração de relatórios.</li>
+              <li>Orçamentos.</li>
+              <li>Previsões de investimento.</li>
+              <li>Relatórios técnicos.</li>
+              <li>Checklists.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <h3>JOB &amp; CO. IMPORTAÇÕES</h3>
+            <p class="role" data-i18n="exp.jobco.role">Import and International Trade Trainer & Consultant</p>
+            <p class="period">2023 – 2026</p>
+            <ul data-i18n="exp.jobco.duties">
+              <li>Formação prática em importação.</li>
+              <li>Pesquisa de fornecedores.</li>
+              <li>Apuramento de custos.</li>
+              <li>Formação de preços de venda.</li>
+              <li>Estratégias de rentabilidade.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <h3>TURMA FRANCESA — LOBITO</h3>
+            <p class="role" data-i18n="exp.franca.role">Accounting Consultant & Trainer</p>
+            <p class="period">2023 – 2025</p>
+            <ul data-i18n="exp.franca.duties">
+              <li>Aplicação de princípios contabilísticos.</li>
+              <li>Lançamentos financeiros.</li>
+              <li>Relatórios de contabilidade financeira e de gestão.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="section section-alt reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="education.eyebrow">Education</p>
+        <h2 class="section-title" data-i18n="education.title">Academic Background</h2>
+      </header>
+      <div class="cards-grid two-col">
+        <article class="edu-card">
+          <h3>UNIVERSIDADE KATYAVALA BWILA</h3>
+          <p class="edu-degree" data-i18n="edu.kbw.degree">Licenciatura em Economia</p>
+          <p class="period">2022 – 2026</p>
+        </article>
+        <article class="edu-card">
+          <h3>INSTITUTO POLITÉCNICO MARTINS FERREIRA</h3>
+          <p class="edu-degree" data-i18n="edu.ipmf.degree">Técnico Médio em Contabilidade e Gestão</p>
+          <p class="period">2018 – 2022</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="skills.eyebrow">Skills</p>
+        <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
+        <p class="section-sub" data-i18n="skills.sub">Competencies acquired through academic training and professional practice.</p>
+      </header>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= LANGUAGES ================= -->
+  <section id="languages" class="section section-alt reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="langs.eyebrow">Languages</p>
+        <h2 class="section-title" data-i18n="langs.title">Languages</h2>
+      </header>
+      <div class="lang-grid">
+        <div class="lang-card"><span class="lang-flag" aria-hidden="true">🇵🇹</span><h3>Português</h3><p data-i18n="langs.pt">Native</p></div>
+        <div class="lang-card"><span class="lang-flag" aria-hidden="true">🇬🇧</span><h3>English</h3><p data-i18n="langs.en">Intermediate</p></div>
+        <div class="lang-card"><span class="lang-flag" aria-hidden="true">🇦🇴</span><h3>Umbundu</h3><p data-i18n="langs.um">Intermediate</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS (honest notice) ================= -->
+  <section id="portfolio" class="section reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="port.eyebrow">Portfolio</p>
+        <h2 class="section-title" data-i18n="port.title">Projects</h2>
+      </header>
+      <div class="projects-notice">
+        <h3 data-i18n="port.noticeTitle">Projects will be published here</h3>
+        <p data-i18n="port.noticeText">Real projects will be published here as they are completed. If you would like to see examples of my work or discuss a project, please contact me directly by email or WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section section-alt reveal">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+        <h2 class="section-title" data-i18n="contact.title">Let's Work Together</h2>
+        <p class="section-sub" data-i18n="contact.sub">Available for freelance projects, consulting and international collaboration.</p>
+      </header>
+      <div class="contact-card">
+        <h3 data-i18n="contact.direct">Direct Contact</h3>
+        <p data-i18n="contact.instructions">To hire me or request a quote, please contact me directly by email or WhatsApp. I reply personally to every message.</p>
+        <div class="contact-buttons">
+          <a href="mailto:jolomba20@gmail.com?subject=Project%20Inquiry" class="btn btn-primary"><span aria-hidden="true">✉</span> <span data-i18n="contact.emailBtn">Send Email</span></a>
+          <a href="https://wa.me/244944269698?text=Hello%20Francisco%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-whatsapp"><span aria-hidden="true">💬</span> WhatsApp</a>
+          <a href="https://linkedin.com/in/staidjob" target="_blank" rel="noopener" class="btn btn-outline"><span aria-hidden="true">in</span> LinkedIn</a>
+        </div>
+        <ul class="contact-list">
+          <li><span aria-hidden="true">✉</span><a href="mailto:jolomba20@gmail.com">jolomba20@gmail.com</a></li>
+          <li><span aria-hidden="true">☎</span><a href="tel:+244944269698">+244 944 269 698</a></li>
+          <li><span aria-hidden="true">☎</span><a href="tel:+244958022649">+244 958 022 649</a></li>
+          <li><span aria-hidden="true">in</span><a href="https://linkedin.com/in/staidjob" target="_blank" rel="noopener">linkedin.com/in/staidjob</a></li>
+          <li><span aria-hidden="true">📍</span> Lobito, Angola</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <h3>FRANCISCO JOLOMBA</h3>
+      <p data-i18n="footer.tagline">Economist | Accountant | Business Consultant</p>
+      <p>Lobito, Angola</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://linkedin.com/in/staidjob" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:jolomba20@gmail.com">Email</a>
+      <a href="https://wa.me/244944269698" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="footer-copy"><p>© <span id="year"></span> Francisco Jolomba. <span data-i18n="footer.rights">All rights reserved.</span></p></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- i18n ---------- */
+  const I18N = {
+    pt:{
+      'brand.tagline':'Economista · Contabilista · Consultor de Empresas',
+      'nav.home':'Início','nav.about':'Sobre','nav.services':'Serviços','nav.experience':'Experiência',
+      'nav.education':'Formação','nav.skills':'Competências','nav.contact':'Contacto',
+      'hero.eyebrow':'Lobito · Angola · Disponível para projectos internacionais',
+      'hero.title':'Economista | Contabilista | Analista Financeiro | Consultor de Empresas',
+      'hero.lead':'Economista e Contabilista com formação académica em Economia e Contabilidade e Gestão. Ajudo empresas a tomar melhores decisões através de análise financeira, controlo de custos e apoio ao comércio internacional.',
+      'hero.quote':'“Transformar Dados Financeiros em Decisões Empresariais Estratégicas.”',
+      'hero.hire':'Contratar (WhatsApp)','hero.email':'Enviar E-mail','hero.services':'Ver Serviços',
+      'hero.photoCaption':'Francisco Jolomba — Lobito, Angola',
+      'about.eyebrow':'Sobre','about.title':'Sobre Mim',
+      'services.eyebrow':'Serviços','services.title':'O Que Faço',
+      'services.sub':'Serviços profissionais focados em análise, contabilidade, consultoria e comércio internacional.',
+      'services.email':'E-mail','services.whatsapp':'WhatsApp',
+      'experience.eyebrow':'Experiência','experience.title':'Experiência Profissional',
+      'exp.lobinave.role':'Inspector — Departamento Comercial',
+      'exp.lobinave.duties':'<li>Conferência de facturas e notas de crédito.</li><li>Elaboração de relatórios.</li><li>Orçamentos.</li><li>Previsões de investimento.</li><li>Relatórios técnicos.</li><li>Checklists.</li>',
+      'exp.jobco.role':'Formador e Consultor de Importação e Comércio Internacional',
+      'exp.jobco.duties':'<li>Formação prática em importação.</li><li>Pesquisa de fornecedores.</li><li>Apuramento de custos.</li><li>Formação de preços de venda.</li><li>Estratégias de rentabilidade.</li>',
+      'exp.franca.role':'Consultor e Formador de Contabilidade',
+      'exp.franca.duties':'<li>Aplicação de princípios contabilísticos.</li><li>Lançamentos financeiros.</li><li>Relatórios de contabilidade financeira e de gestão.</li>',
+      'education.eyebrow':'Formação','education.title':'Formação Académica',
+      'edu.kbw.degree':'Licenciatura em Economia','edu.ipmf.degree':'Técnico Médio em Contabilidade e Gestão',
+      'skills.eyebrow':'Competências','skills.title':'Competências Técnicas',
+      'skills.sub':'Competências adquiridas através de formação académica e prática profissional.',
+      'langs.eyebrow':'Idiomas','langs.title':'Idiomas','langs.pt':'Nativo','langs.en':'Intermédio','langs.um':'Intermédio',
+      'port.eyebrow':'Portfólio','port.title':'Projectos',
+      'port.noticeTitle':'Projectos serão publicados aqui',
+      'port.noticeText':'Projectos reais serão publicados aqui à medida que forem concluídos. Se desejar ver exemplos do meu trabalho ou discutir um projecto, contacte-me directamente por e-mail ou WhatsApp.',
+      'contact.eyebrow':'Contacto','contact.title':'Vamos Trabalhar Juntos',
+      'contact.sub':'Disponível para projectos freelance, consultoria e colaboração internacional.',
+      'contact.direct':'Contacto Directo',
+      'contact.instructions':'Para me contratar ou solicitar um orçamento, contacte-me directamente por e-mail ou WhatsApp. Respondo pessoalmente a cada mensagem.',
+      'contact.emailBtn':'Enviar E-mail',
+      'footer.tagline':'Economista | Contabilista | Consultor de Empresas','footer.rights':'Todos os direitos reservados.'
+    },
+    en:{
+      'brand.tagline':'Economist · Accountant · Business Consultant',
+      'nav.home':'Home','nav.about':'About','nav.services':'Services','nav.experience':'Experience',
+      'nav.education':'Education','nav.skills':'Skills','nav.contact':'Contact',
+      'hero.eyebrow':'Lobito · Angola · Available for international projects',
+      'hero.title':'Economist | Accountant | Financial Analyst | Business Consultant',
+      'hero.lead':'Economist and Accountant with academic training in Economics and Accounting & Management. I help companies make better decisions through financial analysis, cost control and international trade support.',
+      'hero.quote':'“Transforming Financial Data into Strategic Business Decisions.”',
+      'hero.hire':'Hire Me (WhatsApp)','hero.email':'Email Me','hero.services':'View Services',
+      'hero.photoCaption':'Francisco Jolomba — Lobito, Angola',
+      'about.eyebrow':'About','about.title':'About Me',
+      'services.eyebrow':'Services','services.title':'What I Do',
+      'services.sub':'Professional services focused on analysis, accounting, consulting and international trade.',
+      'services.email':'Email','services.whatsapp':'WhatsApp',
+      'experience.eyebrow':'Experience','experience.title':'Professional Experience',
+      'exp.lobinave.role':'Inspector — Commercial Department',
+      'exp.lobinave.duties':'<li>Invoice and credit note verification.</li><li>Report preparation.</li><li>Budgets.</li><li>Investment forecasts.</li><li>Technical reports.</li><li>Checklists.</li>',
+      'exp.jobco.role':'Import and International Trade Trainer & Consultant',
+      'exp.jobco.duties':'<li>Practical import training.</li><li>Supplier research.</li><li>Cost calculation.</li><li>Selling price formation.</li><li>Profitability strategies.</li>',
+      'exp.franca.role':'Accounting Consultant & Trainer',
+      'exp.franca.duties':'<li>Application of accounting principles.</li><li>Financial entries.</li><li>Financial and management accounting reports.</li>',
+      'education.eyebrow':'Education','education.title':'Academic Background',
+      'edu.kbw.degree':'Bachelor’s Degree in Economics','edu.ipmf.degree':'Technical Degree in Accounting & Management',
+      'skills.eyebrow':'Skills','skills.title':'Technical Skills',
+      'skills.sub':'Competencies acquired through academic training and professional practice.',
+      'langs.eyebrow':'Languages','langs.title':'Languages','langs.pt':'Native','langs.en':'Intermediate','langs.um':'Intermediate',
+      'port.eyebrow':'Portfolio','port.title':'Projects',
+      'port.noticeTitle':'Projects will be published here',
+      'port.noticeText':'Real projects will be published here as they are completed. If you would like to see examples of my work or discuss a project, please contact me directly by email or WhatsApp.',
+      'contact.eyebrow':'Contact','contact.title':"Let's Work Together",
+      'contact.sub':'Available for freelance projects, consulting and international collaboration.',
+      'contact.direct':'Direct Contact',
+      'contact.instructions':'To hire me or request a quote, please contact me directly by email or WhatsApp. I reply personally to every message.',
+      'contact.emailBtn':'Send Email',
+      'footer.tagline':'Economist | Accountant | Business Consultant','footer.rights':'All rights reserved.'
+    }
+  };
+
+  /* ---------- SERVICES ---------- */
+  const SERVICES = [
+    {icon:'📊', pt:['Análise Financeira','Interpretação de dados financeiros, indicadores de desempenho e apoio à decisão estratégica.'], en:['Financial Analysis','Interpretation of financial data, performance indicators and support for strategic decisions.']},
+    {icon:'📚', pt:['Serviços de Contabilidade','Aplicação de princípios contabilísticos, lançamentos financeiros e relatórios de contabilidade.'], en:['Accounting Services','Application of accounting principles, financial entries and accounting reports.']},
+    {icon:'💼', pt:['Consultoria Empresarial','Apoio ao planeamento estratégico, controlo de custos e optimização de processos.'], en:['Business Consulting','Support for strategic planning, cost control and process optimization.']},
+    {icon:'🌍', pt:['Consultoria de Importação e Comércio Internacional','Pesquisa de fornecedores, apuramento de custos e estratégias de rentabilidade.'], en:['Import & International Trade Consulting','Supplier research, cost calculation and profitability strategies.']},
+    {icon:'🔍', pt:['Estudo de Mercado','Recolha e análise de informação de mercado para apoiar decisões comerciais.'], en:['Market Research','Collection and analysis of market information to support commercial decisions.']},
+    {icon:'💰', pt:['Análise de Custos e Orçamentação','Elaboração de orçamentos, previsões de investimento e controlo de custos.'], en:['Cost Analysis and Budgeting','Budget preparation, investment forecasts and cost control.']},
+    {icon:'🗂️', pt:['Apoio Administrativo','Conferência de facturas, notas de crédito, checklists e relatórios técnicos.'], en:['Administrative Support','Invoice and credit note verification, checklists and technical reports.']},
+    {icon:'📈', pt:['Relatórios Financeiros','Elaboração de relatórios financeiros e de gestão claros e orientados à decisão.'], en:['Financial Reporting','Preparation of clear financial and management reports oriented to decision-making.']}
+  ];
+
+  /* ---------- SKILLS ---------- */
+  const SKILLS = [
+    'Microsoft Excel','Microsoft Word','Microsoft Office','Outlook','Primavera ERP-Evolution',
+    'Financial Analysis','Cost Analysis','Budgeting','Invoicing','Price Analysis',
+    'Customer Negotiation','International Trade'
+  ];
+
+  /* ---------- STATE ---------- */
+  let currentLang = localStorage.getItem('fj_lang') || 'pt';
+  let currentTheme = localStorage.getItem('fj_theme') || 'light';
+
+  /* ---------- HELPERS ---------- */
+  const $ = (s, r=document) => r.querySelector(s);
+  const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+  const t = (k) => (I18N[currentLang] && I18N[currentLang][k]) || k;
+  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  /* ---------- RENDER SERVICES ---------- */
+  function renderServices(){
+    const grid = $('#servicesGrid'); if(!grid) return;
+    grid.innerHTML = SERVICES.map(s=>{
+      const [title, desc] = currentLang === 'pt' ? s.pt : s.en;
+      const waText = encodeURIComponent((currentLang === 'pt' ? 'Olá Francisco, gostaria de solicitar o serviço: ' : 'Hello Francisco, I would like to request the service: ') + title);
+      const mailSubj = encodeURIComponent((currentLang === 'pt' ? 'Pedido de serviço: ' : 'Service request: ') + title);
+      return `<article class="service-card">
+        <span class="service-icon" aria-hidden="true">${s.icon}</span>
+        <h3>${esc(title)}</h3>
+        <p>${esc(desc)}</p>
+        <div class="service-actions">
+          <a href="https://wa.me/244944269698?text=${waText}" target="_blank" rel="noopener" class="btn btn-whatsapp"><span aria-hidden="true">💬</span> ${esc(t('services.whatsapp'))}</a>
+          <a href="mailto:jolomba20@gmail.com?subject=${mailSubj}" class="btn btn-outline"><span aria-hidden="true">✉</span> ${esc(t('services.email'))}</a>
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  /* ---------- RENDER SKILLS ---------- */
+  function renderSkills(){
+    const grid = $('#skillsGrid'); if(!grid) return;
+    grid.innerHTML = SKILLS.map(name=>`
+      <div class="skill-item"><span class="skill-dot" aria-hidden="true"></span><span class="skill-name">${esc(name)}</span></div>
+    `).join('');
+  }
+
+  /* ---------- APPLY LANGUAGE ---------- */
+  function applyLanguage(){
+    document.documentElement.lang = currentLang;
+    $$('[data-i18n]').forEach(el=>{
+      const key = el.getAttribute('data-i18n');
+      const val = I18N[currentLang][key];
+      if(val === undefined) return;
+      if(el.tagName === 'UL' || /<(li|br|a|strong)/.test(val)) el.innerHTML = val;
+      else el.textContent = val;
+    });
+    const lbl = $('#langLabel'); if(lbl) lbl.textContent = currentLang.toUpperCase();
+    renderServices();
+    renderSkills();
+  }
+
+  /* ---------- APPLY THEME ---------- */
+  function applyTheme(){
+    document.documentElement.setAttribute('data-theme', currentTheme);
+    const ic = $('#themeIcon'); if(ic) ic.textContent = currentTheme === 'dark' ? '☀' : '◐';
+  }
+
+  /* ---------- REVEAL ---------- */
+  function initReveal(){
+    if(!('IntersectionObserver' in window)){
+      $$('.reveal').forEach(el=>el.classList.add('visible')); return;
+    }
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12});
+    $$('.reveal').forEach(el=>io.observe(el));
+  }
+
+  /* ---------- SMOOTH SCROLL ---------- */
+  function initSmoothScroll(){
+    $$('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const id = a.getAttribute('href');
+        if(id.length < 2) return;
+        const target = document.querySelector(id);
+        if(!target) return;
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+        const nav = $('#nav'); if(nav) nav.classList.remove('open');
+        const mb = $('#menuToggle'); if(mb) mb.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* ---------- HEADER SHADOW ---------- */
+  function initHeaderScroll(){
+    const header = $('.site-header'); if(!header) return;
+    const fn = ()=>{ header.style.boxShadow = window.scrollY > 10 ? '0 6px 20px rgba(11,31,58,.08)' : 'none'; };
+    window.addEventListener('scroll', fn, {passive:true});
+    fn();
+  }
+
+  /* ---------- INIT ---------- */
+  document.addEventListener('DOMContentLoaded', ()=>{
+    const y = $('#year'); if(y) y.textContent = new Date().getFullYear();
+    applyTheme();
+    applyLanguage();
+    initReveal();
+    initSmoothScroll();
+    initHeaderScroll();
+
+    const themeBtn = $('#themeToggle');
+    if(themeBtn) themeBtn.addEventListener('click', ()=>{
+      currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('fj_theme', currentTheme);
+      applyTheme();
+    });
+
+    const langBtn = $('#langToggle');
+    if(langBtn) langBtn.addEventListener('click', ()=>{
+      currentLang = currentLang === 'pt' ? 'en' : 'pt';
+      localStorage.setItem('fj_lang', currentLang);
+      applyLanguage();
+    });
+
+    const menuBtn = $('#menuToggle');
+    const nav = $('#nav');
+    if(menuBtn && nav) menuBtn.addEventListener('click', ()=>{
+      const open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
